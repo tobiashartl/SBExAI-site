@@ -81,7 +81,7 @@
     "href": "slides.html",
     "title": "Slides",
     "section": "",
-    "text": "The slides contain the lab instructions. Open them in the browser; press f for full screen and Esc for an overview of all slides.\n\n\n\nBlock\nSlides\n\n\n\n\n1 · Getting started\nOpen\n\n\n2 · Customization\nOpen\n\n\n3 · Agentic coding\nOpen\n\n\n\nBlock 4 slides are published at the end of the course.\nTo print a deck or save it as PDF: add ?print-pdf to the address, then print from the browser."
+    "text": "The slides contain the lab instructions. Open them in the browser; press f for full screen and Esc for an overview of all slides.\n\n\n\nBlock\nSlides\n\n\n\n\nIntro and 1 · Getting started\nOpen\n\n\n2 · Structured AI use\nOpen\n\n\n3 · Agentic coding\nOpen\n\n\nSet-up (reference)\nOpen\n\n\n\nBlock 4 slides are published at the end of the course.\nTo print a deck or save it as PDF: add ?print-pdf to the address, then print from the browser."
   },
   {
     "objectID": "index.html",
@@ -109,7 +109,7 @@
     "href": "index.html#schedule",
     "title": "Responsible use of AI",
     "section": "Schedule",
-    "text": "Schedule\n\n\n\n\n\n\n\nTime\nBlock\n\n\n\n\n12:45–13:00\nDoors open: we check that Claude Code runs on your laptop\n\n\n13:00–13:55\n1 · Getting started: models, effort, modes, plan mode; read the paper and reproduce Table 3\n\n\n13:55–14:50\n2 · Customization: CLAUDE.md, permissions, skills\n\n\n14:50–15:05\nBreak\n\n\n15:05–16:00\n3 · Agentic coding: delegation, subagents, testing your checks\n\n\n16:00–16:55\n4 · Optimal usage: integrity, writing with Claude, a complete research configuration\n\n\n16:55–17:00\nQuestions, feedback"
+    "text": "Schedule\n\n\n\n\n\n\n\nTime\nBlock\n\n\n\n\n12:45–13:00\nDoors open: we check that Claude Code runs on your laptop\n\n\n13:00–13:15\nIntro: responsible GenAI use in research, what stays your responsibility\n\n\n13:15–14:00\n1 · Getting started: a first task with an AI agent, and checking it; read the paper and reproduce Table 3\n\n\n14:00–14:50\n2 · Structured AI use: give the AI a written memory, rules and limits (CLAUDE.md, permissions, skills)\n\n\n14:50–15:05\nBreak\n\n\n15:05–16:00\n3 · Agentic coding: delegation, subagents, testing your checks\n\n\n16:00–16:55\n4 · Optimal usage: integrity, writing with Claude, a complete research configuration\n\n\n16:55–17:00\nQuestions, feedback"
   },
   {
     "objectID": "index.html#before-the-course",
