@@ -735,16 +735,24 @@ Bundled skills to try: <code>/code-review</code>, <code>/simplify</code>, <code>
 </p>
 </section>
 <section class="slide level2 lab scrollable">
-<h2>Lab 2.2 · Write a skill (15 min)</h2>
+<h2>Lab 2.2 · Write your own skill: UM design (15 min)</h2>
 <ol type="1">
-<li><p>Write <code>/verify-citations</code> (start from the example). Add three references you know to <code>review/refs.bib</code> <strong>from memory</strong>, with DOIs if you know them, and run:</p>
+<li><p>Ask Claude to write the skill. Do not write the file by hand:</p>
 <blockquote>
-<p>/verify-citations review/refs.bib</p>
-</blockquote>
-<p>Which fields were wrong?</p></li>
-<li><p>Type <code>/clear</code> and ask in plain words: <em>Are the references in my bibliography correct?</em> Does Claude use your skill? If not, improve the description.</p></li>
+<p>Write a skill <code>um-design</code> in <code>~/.claude/skills/um-design/SKILL.md</code>. It looks up the corporate design of Maastricht University (colours, fonts, logo, slide layout) and builds a document in that design: a presentation, a paper or a poster. Ask me what you need to know before you write it.</p>
+</blockquote></li>
+<li><p>Open <code>SKILL.md</code> and revise it yourself:</p>
+<ul>
+<li>Does the description say <strong>what it does</strong> and <strong>when to use it</strong>?</li>
+<li>Is the output format the one you use (Quarto, LaTeX Beamer, PowerPoint)?</li>
+<li>Are the design values (colour codes, fonts, logo file) saved in the skill folder, so that Claude does not look them up again each time?</li>
+</ul></li>
+<li><p>Type <code>/clear</code> and ask in plain words for five slides in UM design on a topic you have in mind: your next seminar talk, a paper idea. Does Claude use your skill? If not, improve the description.</p></li>
+<li><p>Compare the slides with a real UM presentation. Correct what is wrong <strong>in the skill</strong>, not in the slides, and build them again.</p></li>
 </ol>
-<p>Extra material: write <code>/lit-search</code>.</p>
+<p class="small muted">
+A skill in <code>~/.claude/skills/</code> works in all your projects; one in <code>.claude/skills/</code> only in this project.
+</p>
 </section></section>
 <section>
 <section class="title-slide slide level1 center" data-background-color="#001c3d">
@@ -1041,6 +1049,10 @@ Extra material: More details and tasks.
 <section class="slide level2">
 <h2>Task · A search skill</h2>
 <p>Write <code>/lit-search</code>: given a topic, query <code>https://api.openalex.org/works?filter=title_and_abstract.search:&lt;topic&gt;&amp;sort=cited_by_count:desc&amp;per-page=15</code>, return a table (authors, year, title, journal, DOI, citations), and save it to <code>review/candidates.csv</code>. Run <code>/lit-search minimum wage employment</code>. Which results do not belong in your review?</p>
+</section>
+<section class="slide level2">
+<h2>Task · Check your references</h2>
+<p>Write <code>/verify-citations</code> (start from the example). Add three references you know to <code>review/refs.bib</code> <strong>from memory</strong>, with DOIs if you know them, and run <code>/verify-citations review/refs.bib</code>. Which fields were wrong?</p>
 </section>
 <section class="slide level2">
 <h2>Frontmatter fields</h2>
