@@ -126,6 +126,13 @@
     "text": "Data and AI use\nAnything Claude reads is sent to an external server. Do not bring confidential data (CBS microdata, administrative registers, personal data, data under an NDA) to the course; we work with public data. Follow your doctoral regulations and the journals’ policies on disclosing AI use."
   },
   {
+    "objectID": "index.html#acknowledgements",
+    "href": "index.html#acknowledgements",
+    "title": "Responsible use of AI",
+    "section": "Acknowledgements",
+    "text": "Acknowledgements\nWe thank Cedric Pots for going carefully through the whole course before it ran and for his comments."
+  },
+  {
     "objectID": "setup.html",
     "href": "setup.html",
     "title": "Setup before the course",
